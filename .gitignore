@@ -1,0 +1,4 @@
+.venv/
+.DS_Store
+.venv311/
+cauliflower_efficientnetv2s_model.keras
